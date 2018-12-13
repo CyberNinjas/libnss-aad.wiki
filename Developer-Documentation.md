@@ -1,5 +1,23 @@
 **Note: this documentation is for maintainers, and is updated frequently; for official documentation please consult the `libnss-aad` [README](https://github.com/outlook/libnss-aad/blob/master/README.md#libnss-aad-linux-name-switch-service-plugin-for-passwd-and-group-lookups-into-azure-active-directory).**
 
+## Compiling
+
+1) Fetch source code:
+
+```terminal
+git clone https://github.com/CyberNinjas/libnss-aad
+
+cd libnss-aad
+```
+
+2) Compile:
+
+```terminal
+cargo build # --release
+```
+
+See also: [Compiling failure: unresolved import `self::hyper::header::Authorization` #7](https://github.com/outlook/libnss-aad/issues/7)
+
 ## Tools
 
 - [getent](https://linux.die.net/man/1/getent)
