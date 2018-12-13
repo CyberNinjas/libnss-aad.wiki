@@ -25,3 +25,7 @@ Example:
     strace -ttt getent passwd $(whoami)
 
 ```
+
+## Resources
+
+- [Name Service Switch (The GNU C Library)](https://www.gnu.org/software/libc/manual/html_node/Name-Service-Switch.html)
