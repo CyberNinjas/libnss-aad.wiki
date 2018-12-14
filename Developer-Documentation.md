@@ -49,3 +49,5 @@ Example:
 - [Name Service Switch (The GNU C Library)](https://www.gnu.org/software/libc/manual/html_node/Name-Service-Switch.html)
 
 - [nss-systemd](https://www.freedesktop.org/software/systemd/man/nss-systemd.html)
+
+- [nss_ldap](https://www.padl.com/OSS/nss_ldap.html)
